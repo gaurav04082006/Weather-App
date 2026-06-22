@@ -1,0 +1,64 @@
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body {
+    font-family: Arial;
+    background-image: radial-gradient(circle, #6de1f2, #5fd7ff, #71cbff, #96baff, #c0a6ff, #de95e9, #f486cb, #ff7aa8, #ff887e, #ffab4e, #fcd627, #b7ff46);
+    height: 100vh;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+}
+
+.container {
+    background-image: linear-gradient(to right, #e46ee5, #ff5ea1, #ff8351, #ffbc00, #a8eb12);
+    width: 350px;
+    padding: 30px;
+    border-radius: 15px;
+    text-align: center;
+    box-shadow: 0 5px 15px rgba(0,0,0,0.2);
+}
+
+h1 {
+    margin-bottom: 20px;
+}
+
+.search-box {
+    display: flex;
+    gap: 10px;
+}
+
+input {
+    flex: 1;
+    padding: 10px;
+    font-size: 16px;
+}
+
+button {
+    padding: 10px 15px;
+    background: #007BFF;
+    color: white;
+    border: none;
+    cursor: pointer;
+    border-radius: 5px;
+}
+
+button:hover {
+    background: #0056b3;
+}
+
+.weather-box {
+    margin-top: 25px;
+}
+
+.weather-box h2 {
+    color: #333;
+}
+
+.weather-box h3 {
+    font-size: 40px;
+    margin: 15px 0;
+}
